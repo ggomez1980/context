@@ -1,13 +1,10 @@
-
-function Navbar({ items }) {
-
-  const total = items.cart.reduce((total, num) => {
-    console.log(num)
-    return total + num.price
-  }, 0)
+import { useProduct } from "../context/ProductContext"
 
 
-  console.log(total)
+function Navbar() {
+
+  const { items } = useProduct()
+
 
   return (
     <div className="navbar">
